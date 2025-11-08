@@ -1,0 +1,18 @@
+# Core AI framework
+anthropic>=0.39.0  # Claude API with vision and tool use capabilities
+
+# Environment management
+python-dotenv>=1.0.0  # Load API keys from .env files
+
+# HTTP requests
+requests>=2.31.0  # For Shopify API calls
+
+# Image processing
+Pillow>=10.0.0  # Image loading and encoding for Claude vision
+
+# Testing framework
+pytest>=7.4.0  # Unit and integration testing
+pytest-cov>=4.1.0  # Test coverage reporting
+
+# Optional: Enhanced testing
+pytest-timeout>=2.2.0  # Prevent hanging tests with API calls

@@ -1,0 +1,59 @@
+{
+  "_comment": "Ground truth data for sample products - used for testing",
+  "products": [
+    {
+      "filename": "silver_pendant.jpg",
+      "expected_analysis": {
+        "product_type": "pendant necklace",
+        "materials": ["sterling silver", "turquoise", "stone"],
+        "colors": ["silver", "blue", "turquoise"],
+        "style_keywords": ["southwestern", "boho", "handcrafted", "artisan"],
+        "size_range": "pendant: 1-2 inches, chain: 16-20 inches"
+      },
+      "expected_price_range": {
+        "low": 30,
+        "high": 70,
+        "typical": 45
+      },
+      "notes": "Classic southwestern turquoise pendant - should be easily identifiable"
+    },
+    {
+      "filename": "ceramic_earrings.jpg",
+      "expected_analysis": {
+        "product_type": "drop earrings",
+        "materials": ["ceramic", "glaze", "pottery"],
+        "colors": ["white", "cream", "blue"],
+        "style_keywords": ["minimalist", "geometric", "modern", "handmade"],
+        "size_range": "drop length: 1.5-2.5 inches"
+      },
+      "expected_price_range": {
+        "low": 20,
+        "high": 40,
+        "typical": 28
+      },
+      "notes": "Minimalist ceramic earrings - tests modern aesthetic recognition"
+    },
+    {
+      "filename": "brass_bracelet.jpg",
+      "expected_analysis": {
+        "product_type": "cuff bracelet",
+        "materials": ["brass", "metal", "hammered"],
+        "colors": ["gold", "brass", "bronze"],
+        "style_keywords": ["industrial", "modern", "minimalist", "adjustable"],
+        "size_range": "adjustable, fits most wrists"
+      },
+      "expected_price_range": {
+        "low": 25,
+        "high": 55,
+        "typical": 38
+      },
+      "notes": "Hammered brass cuff - tests metal identification and industrial style"
+    }
+  ],
+  "test_guidelines": {
+    "image_analysis": "Product type and primary materials should match closely. Style keywords should have 2+ overlaps. Colors should identify main visible colors.",
+    "pricing": "Suggested price should fall within typical +/- 30%. Range should encompass expected range. Reasoning should mention comparable products.",
+    "description": "Should be 3-4 paragraphs, mention key materials, include styling suggestions, avoid clichés.",
+    "title": "Should be under 70 characters, include product type and primary material, be SEO-friendly."
+  }
+}

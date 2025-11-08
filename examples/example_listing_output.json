@@ -1,0 +1,47 @@
+{
+  "example_complete_listing": {
+    "draft_id": "1234567890",
+    "preview_url": "https://yourstore.myshopify.com/admin/products/1234567890",
+    "title": "Turquoise Pendant Necklace - Southwestern Boho - Sterling Silver",
+    "price": 51.75,
+    "needs_approval": true,
+    "product_info": {
+      "product_type": "pendant necklace",
+      "materials": ["sterling silver", "turquoise stone"],
+      "colors": ["silver", "turquoise blue"],
+      "style_keywords": ["southwestern", "handcrafted", "boho", "artisan"],
+      "estimated_size": "pendant: approximately 1.5 inches, chain: 18 inches"
+    },
+    "pricing": {
+      "suggested_price": 45.00,
+      "price_range": {
+        "low": 35.00,
+        "high": 65.00
+      },
+      "reasoning": "Based on web search of comparable handmade sterling silver turquoise pendants on Etsy and artisan marketplaces. Similar pieces range from $35-$65 depending on size and craftsmanship. Mid-range pricing at $45 positions competitively for handmade artisan jewelry while respecting the craft.",
+      "sources": 7
+    },
+    "description": "This striking turquoise pendant captures the timeless appeal of Southwestern artisan jewelry. Set in gleaming sterling silver, the genuine turquoise stone displays rich blue-green hues that shift beautifully in natural light. The handcrafted setting showcases traditional metalworking techniques passed down through generations.\n\nEach element of this necklace speaks to quality craftsmanship. The sterling silver has been carefully shaped and polished to complement the natural beauty of the turquoise without overwhelming it. The stone itself shows the characteristic matrix patterns that make genuine turquoise so distinctive and desirable.\n\nThis versatile piece works equally well dressed up or down. Layer it with other necklaces for a bohemian look, or let it stand alone as a statement piece. The 18-inch chain sits perfectly at the collarbone, making it flattering for most necklines. It's the kind of jewelry that becomes a daily favorite—beautiful enough for special occasions yet durable enough for everyday wear."
+  },
+  "_notes": {
+    "what_makes_this_good": [
+      "Title is under 70 characters and SEO-optimized",
+      "Price includes 15% markup over researched base price",
+      "Description is 3 paragraphs, specific and detailed",
+      "No clichés like 'perfect gift' or 'treat yourself'",
+      "Sensory details (how it looks, catches light)",
+      "Styling suggestions included",
+      "Emphasizes craftsmanship and materials",
+      "needs_approval is true (human-in-the-loop)",
+      "All data is structured and validates correctly"
+    ],
+    "common_mistakes_to_avoid": [
+      "Title too long (>70 chars hurts SEO)",
+      "Forgetting to apply markup to price",
+      "Generic descriptions that could apply to anything",
+      "Missing product_type or materials in analysis",
+      "Pricing outside reasonable range for category",
+      "Not requiring human approval for publishing"
+    ]
+  }
+}

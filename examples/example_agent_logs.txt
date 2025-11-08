@@ -1,0 +1,175 @@
+Example Luna Execution Log
+===========================
+
+$ python run_luna.py --image data/sample_products/silver_pendant.jpg
+
+╔══════════════════════════════════════════════════════════╗
+║                                                          ║
+║              🤖 LISTING AGENT LUNA 🌙                    ║
+║                                                          ║
+║      AI-Powered Shopify Listing Creation                ║
+║      From Product Photos to Perfect Listings            ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
+
+🤖 Initializing Listing Agent Luna...
+🎓 Workshop mode enabled - extra logging and safety checks active
+✅ Luna initialized successfully
+
+📸 Processing: data/sample_products/silver_pendant.jpg
+============================================================
+
+🤖 Luna starting analysis...
+👁️  Analyzing product photo...
+[Claude Vision API call - processing image...]
+✓ Identified: pendant necklace
+✓ Materials: sterling silver, turquoise stone
+✓ Style: southwestern, boho, handcrafted
+
+💰 Researching competitive pricing...
+[Web search for: pendant necklace sterling silver turquoise handmade price]
+[Claude analyzing search results...]
+✓ Found 7 comparable products
+✓ Price range: $35.00 - $65.00
+✓ Suggested price: $45.00
+
+✍️  Generating product description...
+[Loading template: src/prompts/description_template.txt]
+[Claude generating description...]
+✓ Description: 487 characters (within limit)
+
+🏷️  Creating SEO-optimized title...
+[Loading template: src/prompts/title_template.txt]
+[Claude generating title...]
+✓ Title: "Turquoise Pendant Necklace - Southwestern Boho - Sterling Silver"
+✓ Length: 66 characters (SEO-friendly)
+
+🏪 Creating Shopify draft listing...
+[Applying 15% markup: $45.00 → $51.75]
+[Uploading image to Shopify...]
+[Creating product draft...]
+✓ Draft created: ID 8234567890
+
+============================================================
+✅ SUCCESS!
+============================================================
+
+📝 Draft Listing Created
+   ID: 8234567890
+   Title: Turquoise Pendant Necklace - Southwestern Boho - Sterling Silver
+   Price: $51.75
+
+🔗 Preview URL:
+   https://yourstore.myshopify.com/admin/products/8234567890
+
+🛑 IMPORTANT: Listing created as DRAFT
+   → Review in Shopify admin before publishing
+   → Check that price, description, and title are accurate
+   → Luna learns from your edits!
+
+
+===========================
+What Happened Behind the Scenes
+===========================
+
+1. PERCEIVE (Image Analysis)
+   - Loaded image: data/sample_products/silver_pendant.jpg
+   - Encoded as base64 (78,234 bytes)
+   - Sent to Claude vision API (claude-sonnet-4-20250514)
+   - Received structured JSON response
+   - Validated required fields
+   - Extracted actionable product data
+
+2. REASON (Pricing & Description)
+   a) Price Research:
+      - Built search query from product info
+      - Used Claude with web_search tool
+      - Claude searched: "pendant necklace sterling silver turquoise handmade price"
+      - Analyzed 7 comparable Etsy listings
+      - Synthesized price recommendation: $45
+      - Provided reasoning based on market data
+
+   b) Description Generation:
+      - Loaded template with product info
+      - Called Claude to generate compelling copy
+      - Validated length (487 < 500 char limit)
+      - Result: 3-paragraph description
+
+   c) Title Generation:
+      - Formatted product info for title prompt
+      - Claude generated SEO-optimized title
+      - Validated length (66 < 70 char limit)
+
+3. ACT (Create Listing)
+   - Applied 15% markup: $45.00 * 1.15 = $51.75
+   - Uploaded product image to Shopify
+   - Created draft product (status='draft')
+   - Retrieved preview URL
+   - Returned results to user
+
+4. HUMAN-IN-THE-LOOP
+   - Listing created as draft (not published)
+   - Requires manual review in Shopify admin
+   - User can edit, approve, or delete
+   - No automatic publishing (safety check)
+
+Total time: ~45 seconds
+API calls: 4 (1 vision, 1 tool use, 2 text generation)
+
+
+===========================
+Common Variations You Might See
+===========================
+
+ERROR Example:
+❌ Error creating listing: Image not found: data/my_products/bracelet.jpg
+   → Check file path is correct
+   → Ensure file exists
+
+SUCCESS with Warnings:
+⚠️  Warning: Could not upload image: Connection timeout
+   Listing will be created without image. You can add it manually.
+✅ Draft created: ID 8234567891
+
+BATCH Processing:
+📦 Found 3 images to process
+────────────────────────────────────────────────────────
+[1/3] Processing: silver_pendant.jpg
+────────────────────────────────────────────────────────
+... (same as above)
+✅ Draft created: Turquoise Pendant...
+
+────────────────────────────────────────────────────────
+[2/3] Processing: ceramic_earrings.jpg
+────────────────────────────────────────────────────────
+... (processing)
+✅ Draft created: Ceramic Drop Earrings...
+
+────────────────────────────────────────────────────────
+[3/3] Processing: brass_bracelet.jpg
+────────────────────────────────────────────────────────
+... (processing)
+✅ Draft created: Hammered Brass Cuff...
+
+============================================================
+BATCH PROCESSING SUMMARY
+============================================================
+
+✅ Successful: 3/3
+❌ Failed: 0/3
+
+📝 Created drafts:
+  silver_pendant.jpg
+    → Turquoise Pendant Necklace - Southwestern Boho - Sterling Silver
+    → $51.75
+    → https://yourstore.myshopify.com/admin/products/8234567890
+
+  ceramic_earrings.jpg
+    → Ceramic Drop Earrings - Minimalist Geometric - Glazed Stoneware
+    → $32.20
+    → https://yourstore.myshopify.com/admin/products/8234567891
+
+  brass_bracelet.jpg
+    → Hammered Brass Cuff - Industrial Modern - Adjustable Bracelet
+    → $43.70
+    → https://yourstore.myshopify.com/admin/products/8234567892

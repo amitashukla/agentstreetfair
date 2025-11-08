@@ -1,0 +1,25 @@
+Generate an SEO-optimized product title for an online artisan marketplace (similar to Etsy).
+
+Product Information:
+{product_info}
+
+Requirements:
+- Format: [Product Type] - [Key Distinctive Feature] - [Primary Material/Style]
+- Maximum 70 characters (strict limit for SEO)
+- Include the primary material (e.g., Sterling Silver, Ceramic, Brass)
+- Include one distinctive style keyword (e.g., Boho, Minimalist, Vintage, Modern)
+- Use natural, readable language (not keyword-stuffed)
+- Capitalize appropriately (title case for main words)
+
+Examples of good titles:
+- "Turquoise Pendant Necklace - Southwestern Boho - Sterling Silver"
+- "Ceramic Drop Earrings - Minimalist Geometric - Glazed Stoneware"
+- "Hammered Brass Cuff - Industrial Modern - Adjustable Bracelet"
+- "Pearl Stud Earrings - Classic Elegant - 14K Gold Filled"
+
+Examples of bad titles (avoid these):
+- "BEAUTIFUL AMAZING NECKLACE HANDMADE ARTISAN SILVER TURQUOISE BOHO" (keyword stuffed)
+- "Necklace" (not descriptive enough)
+- "Handcrafted Artisan Sterling Silver Turquoise Pendant Necklace with Southwestern Boho Vibes" (too long, over 70 chars)
+
+Return ONLY the product title, nothing else. No quotes, no explanation, just the title text.
